@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Seema 👋
 
-<!--
-**simsang75/simsang75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer in London. 8 years at Idio, later Optimizely, working on
+Content Recommendations: a multi-tenant SaaS platform that personalises content
+on enterprise websites.
 
-Here are some ideas to get you started:
+Most of that work lives in private company repos, so the green squares are all
+you'll see of it here. This is what's behind them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Back end, platform and SDK (2025 – 2026)
+
+- **JavaScript SDK.** Started and wrote most of a TypeScript SDK to replace two
+  legacy browser scripts with one CSP-safe bundle, served the same to every
+  region. Proved it was a drop-in replacement with parity tests against the
+  production scripts in jsdom and three browsers (Playwright). Spec-driven
+  with OpenSpec.
+- **Content sync from Optimizely's data platform.** Changes across the PHP API,
+  the background jobs and a Kotlin/Spring sync service, so customer content
+  could flow in without scraping.
+- **Security.** Closed every path that let read-only users change data, and
+  fixed session cookie and login issues in the dashboard.
+- **Reliability.** Fixed large and long-running feed imports, found the root
+  cause of a regional outage and wrote the RCA, and fixed data disks unmounting
+  at random in our Chef setup.
+- **Scraping service (Python).** Custom scrapers, including login-protected
+  sites, and a language detection fix.
+- **CI and tooling.** Moved CI for four PHP repos to MySQL 8.4 (approved, not yet
+  merged), set up linting and CI for the SDK,
+  and built AI developer skills the team uses day to day.
+- **Support.** Around 50 escalated customer cases, traced through
+  Elasticsearch, MySQL and server logs.
+
+## Front end (2018 – 2024)
+
+- Customer-facing recommendation widgets: carousels, fly-ins, filters,
+  dataLayer and conversion tracking, for a wide range of enterprise sites.
+- Moved the widget library to Mustache so it runs under strict
+  Content Security Policy.
+
+## Tech
+
+TypeScript · JavaScript · PHP · Python · Kotlin · MySQL · Elasticsearch ·
+Redis · Docker · Azure · Chef · GitHub Actions · Datadog · Playwright · Vitest
+
+📫 [LinkedIn](https://linkedin.com/in/seema-sangwan)
